@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">DailyPlate</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_headline">Nourish every day with clarity.</string>
+    <string name="auth_subtitle">Plan your daily meals, log calories and macros effortlessly, and stay aligned with your personal nutrition targets.</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_sync_note">Your daily diet plans and macro logs stay securely synced to your Google account.</string>
+    <string name="auth_hero_desc">Balanced daily meal spread with fresh bowls and wholesome ingredients</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_plans">Plans</string>
+    <string name="nav_goals">Goals</string>
+
+    <!-- Today Dashboard -->
+    <string name="log_meal">Log Meal</string>
+    <string name="calories_remaining">remaining</string>
+    <string name="calories_over">over goal</string>
+    <string name="kcal_unit">kcal</string>
+    <string name="macro_protein">Protein</string>
+    <string name="macro_carbs">Carbs</string>
+    <string name="macro_fat">Fat</string>
+    <string name="hydration_title">Hydration</string>
+    <string name="empty_meals_title">Your plate is ready</string>
+    <string name="empty_meals_body">Log a meal or apply a curated daily diet plan to start tracking your calories and macros.</string>
+    <string name="empty_plate_desc">Ceramic plate with wooden utensils and rosemary sprig</string>
+
+    <!-- Meal Sheet -->
+    <string name="sheet_log_meal_title">Log a Meal</string>
+    <string name="sheet_edit_meal_title">Edit Meal</string>
+    <string name="tab_quick_add">Quick Add</string>
+    <string name="tab_custom_meal">Custom Entry</string>
+    <string name="tab_my_foods">My Foods</string>
+    <string name="save_meal">Save Meal</string>
+    <string name="update_meal">Update Meal</string>
+    <string name="delete_meal">Delete Meal</string>
+
+    <!-- Plans & Goals -->
+    <string name="plans_title">Daily Diet Plans</string>
+    <string name="plans_subtitle">Apply a balanced meal blueprint to your selected day or save your own go-to dishes.</string>
+    <string name="goals_title">Nutrition Targets</string>
+    <string name="goals_subtitle">Customize your daily calories, protein, carbohydrates, fats, and water intake.</string>
+    <string name="save_targets">Save Daily Targets</string>
+    <string name="sign_out">Sign Out</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "DailyPlate",
+  "description": "A daily diet plan application with calorie and macronutrient tracking, meal logging, and personalized nutrition goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
